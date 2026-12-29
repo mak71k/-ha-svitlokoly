@@ -1,0 +1,11 @@
+{
+  "domain": "svitlokoly",
+  "name": "Світло Коли",
+  "codeowners": ["@mak71k"],
+  "config_flow": true,
+  "documentation": "https://github.com/mak71k/-ha-svitlokoly",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/mak71k/-ha-svitlokoly/issues",
+  "version": "0.1.0"
+}

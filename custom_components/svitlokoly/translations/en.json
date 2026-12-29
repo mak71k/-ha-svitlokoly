@@ -1,0 +1,47 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "region": "City or region and operator"
+        }
+      },
+      "group": {
+        "data": {
+          "group": "Group"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to load schedule",
+      "no_data": "No schedule for today or tomorrow. Try later."
+    },
+    "abort": {
+      "already_configured": "Already configured"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Scheduled status",
+        "state": {
+          "no_outage": "No scheduled outage",
+          "outage": "Scheduled outage",
+          "possible": "Possible outage"
+        }
+      },
+      "next_off": {
+        "name": "Next outage"
+      },
+      "restore": {
+        "name": "Planned restoration"
+      },
+      "minutes": {
+        "name": "Minutes to outage"
+      },
+      "checked": {
+        "name": "Last check"
+      }
+    }
+  }
+}
